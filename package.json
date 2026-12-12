@@ -1,0 +1,6 @@
+{
+  "name": "stockify",
+  "private": true,
+  "scripts": { "dev": "concurrently -k -n api,web -c blue,green \"npm:dev:backend\" \"npm:dev:frontend\"", "dev:backend": "npm --prefix backend run dev", "dev:frontend": "npm --prefix frontend run dev", "build": "npm --prefix frontend run build", "test": "npm --prefix backend test" },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}
